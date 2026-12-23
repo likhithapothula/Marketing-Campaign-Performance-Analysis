@@ -88,7 +88,7 @@ Data preparation was performed using Microsoft Excel.
 
 ## 📊 Dashboard Preview
 
-![Marketing Campaign Dashboard](Dashboard/Marketing_Campaign_Dashboard.png)
+![Marketing Campaign Dashboard](Marketing_Campaign_Dashboard.png)
 
 ## 📌 Dashboard Features
 
