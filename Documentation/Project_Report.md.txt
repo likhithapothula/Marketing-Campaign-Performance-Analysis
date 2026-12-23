@@ -1,0 +1,102 @@
+# Marketing Campaign Performance Analysis
+## Project Documentation
+
+### 1. Project Overview
+This project analyzes marketing campaign performance to evaluate marketing expenditure, revenue generation, campaign effectiveness, and customer conversions.
+
+The objective is to identify high-performing marketing platforms and campaigns and provide insights that can help businesses improve marketing efficiency and return on investment.
+
+### 2. Business Problem
+Businesses run marketing campaigns across multiple platforms, regions, and audience segments. However, understanding which campaigns generate better returns and which platforms convert customers effectively can be challenging.
+
+This project uses data analytics and visualization to evaluate campaign performance and support better marketing decisions.
+
+### 3. Project Objectives
+- Analyze total marketing expenditure and revenue.
+- Measure campaign ROI and ROAS.
+- Evaluate click-through rate and conversion rate.
+- Compare performance across marketing platforms.
+- Identify effective audience segments.
+- Analyze revenue across different regions.
+- Support data-driven marketing optimization.
+
+### 4. Tools and Technologies
+| Tool | Purpose |
+|---|---|
+| Microsoft Excel | Data cleaning, validation and KPI calculations |
+| Power BI | Interactive dashboard development |
+| DAX | KPI measures and calculations |
+| GitHub | Project hosting and documentation |
+
+### 5. Dataset Description
+The dataset contains marketing campaign information, including:
+
+- Campaign ID and Campaign Name
+- Campaign Type and Platform
+- Campaign Start and End Dates
+- Region and Audience Segment
+- Impressions and Clicks
+- Leads Generated and Conversions
+- Marketing Spend and Revenue Generated
+- CTR, Conversion Rate, ROI, CPC, CPM and CAC
+
+### 6. Data Cleaning Process
+The following checks were performed in Excel:
+
+1. Checked for duplicate records.
+2. Identified missing values.
+3. Verified column data types.
+4. Checked invalid and inconsistent values.
+5. Prepared the cleaned dataset for analysis.
+
+### 7. KPI Calculations
+
+| KPI | Formula |
+|---|---|
+| CTR | Clicks / Impressions × 100 |
+| Conversion Rate | Conversions / Clicks × 100 |
+| CPC | Marketing Spend / Clicks |
+| CPM | Marketing Spend / Impressions × 1,000 |
+| CAC | Marketing Spend / Conversions |
+| ROAS | Revenue / Marketing Spend |
+| ROI | (Revenue - Marketing Spend) / Marketing Spend × 100 |
+
+### 8. Power BI Dashboard
+The interactive dashboard includes:
+
+- KPI cards for marketing performance.
+- Revenue by Marketing Platform.
+- Top 10 Campaigns by ROI.
+- Marketing Spend vs Revenue by Platform.
+- Conversions by Audience Segment.
+- Revenue by Region.
+- Interactive slicers for Platform, Region and Campaign Type.
+
+### 9. Key Performance Results
+The dashboard reports the following overall metrics:
+
+| KPI | Result |
+|---|---:|
+| Total Marketing Spend | ₹18.8M |
+| Total Revenue | ₹41.4M |
+| Overall ROAS | 2.20 |
+| Overall ROI | 119.9% |
+| Overall CTR | 3.17% |
+| Conversion Rate | 4.21% |
+| Overall CAC | ₹329.30 |
+
+### 10. Business Value
+This analysis provides a structured view of marketing performance. It helps businesses compare campaign effectiveness, understand marketing costs, evaluate revenue generation and identify areas for further investigation.
+
+### 11. Conclusion
+The project demonstrates an end-to-end data analytics workflow using Microsoft Excel and Power BI. It combines data cleaning, KPI calculations, DAX measures, interactive visualizations and business-focused analysis.
+
+The resulting dashboard provides a foundation for making data-driven marketing decisions.
+
+### 12. Future Improvements
+- Perform deeper campaign-level analysis.
+- Add month-over-month performance trends.
+- Integrate SQL for advanced data querying.
+- Develop predictive models for campaign performance.
+- Automate data refresh and reporting.
+
