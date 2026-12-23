@@ -91,7 +91,8 @@ The interactive dashboard includes:
 
 ## 🖼️ Dashboard Preview
 
-![Marketing Campaign Performance Dashboard](Dashboard/Marketing_Campaign_Dashboard.png)
+![Marketing Campaign Performance Dashboard](‎Documentation/Marketing_Campaign_Dashboard.png‎
+)
 
 ## 💡 Business Insights
 
